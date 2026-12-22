@@ -4,6 +4,10 @@ A responsive sentiment analytics dashboard built around the existing airline-twe
 
 ![TweetSense AI dashboard preview](frontend/public/dashboard-preview.svg)
 
+### Sentiment Analyzer
+
+![TweetSense AI sentiment analyzer preview](frontend/public/analyzer-preview.svg)
+
 ## Project layout
 
 ```text
