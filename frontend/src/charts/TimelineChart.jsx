@@ -21,9 +21,9 @@ export default function TimelineChart({ timeline }) {
           labelFormatter={(value) => new Date(`${value}T12:00:00`).toLocaleDateString(undefined, { month: "short", day: "numeric" })}
           formatter={(value, name) => [Number(value).toLocaleString(), `${name[0].toUpperCase()}${name.slice(1)}`]}
         />
-        <Area type="monotone" dataKey="negative" stroke={SENTIMENT_COLORS.negative} fill={`url(#timeline-negative)`} strokeWidth={2} />
-        <Area type="monotone" dataKey="neutral" stroke={SENTIMENT_COLORS.neutral} fill={`url(#timeline-neutral)`} strokeWidth={2} />
-        <Area type="monotone" dataKey="positive" stroke={SENTIMENT_COLORS.positive} fill={`url(#timeline-positive)`} strokeWidth={2} />
+        <Area type="monotone" dataKey="negative" stroke={SENTIMENT_COLORS.negative} fill={`url(#timeline-negative)`} strokeWidth={2} isAnimationActive={false} />
+        <Area type="monotone" dataKey="neutral" stroke={SENTIMENT_COLORS.neutral} fill={`url(#timeline-neutral)`} strokeWidth={2} isAnimationActive={false} />
+        <Area type="monotone" dataKey="positive" stroke={SENTIMENT_COLORS.positive} fill={`url(#timeline-positive)`} strokeWidth={2} isAnimationActive={false} />
       </AreaChart>
     </ResponsiveContainer>
   );

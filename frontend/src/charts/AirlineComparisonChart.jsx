@@ -20,9 +20,9 @@ export default function AirlineComparisonChart({ airlines, selected }) {
           formatter={(value, name) => [Number(value).toLocaleString(), `${name[0].toUpperCase()}${name.slice(1)}`]}
         />
         <Legend verticalAlign="top" align="right" iconType="circle" iconSize={7} wrapperStyle={{ color: "var(--text-secondary)", fontSize: 11, paddingBottom: 15 }} />
-        <Bar dataKey="negative" name="Negative" fill={SENTIMENT_COLORS.negative} radius={[4, 4, 0, 0]} opacity={selected ? 0.6 : 1} />
-        <Bar dataKey="neutral" name="Neutral" fill={SENTIMENT_COLORS.neutral} radius={[4, 4, 0, 0]} opacity={selected ? 0.6 : 1} />
-        <Bar dataKey="positive" name="Positive" fill={SENTIMENT_COLORS.positive} radius={[4, 4, 0, 0]} opacity={selected ? 0.6 : 1} />
+        <Bar dataKey="negative" name="Negative" fill={SENTIMENT_COLORS.negative} radius={[4, 4, 0, 0]} opacity={selected ? 0.6 : 1} isAnimationActive={false} />
+        <Bar dataKey="neutral" name="Neutral" fill={SENTIMENT_COLORS.neutral} radius={[4, 4, 0, 0]} opacity={selected ? 0.6 : 1} isAnimationActive={false} />
+        <Bar dataKey="positive" name="Positive" fill={SENTIMENT_COLORS.positive} radius={[4, 4, 0, 0]} opacity={selected ? 0.6 : 1} isAnimationActive={false} />
       </BarChart>
     </ResponsiveContainer>
   );

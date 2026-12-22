@@ -19,7 +19,7 @@ export default function NegativeReasonChart({ reasons, limit = 8 }) {
           formatter={(value) => [Number(value).toLocaleString(), "Negative tweets"]}
           labelFormatter={(label, payload) => payload?.[0]?.payload?.reason || label}
         />
-        <Bar dataKey="count" fill="url(#reasonGradient)" radius={[0, 6, 6, 0]} />
+        <Bar dataKey="count" fill="url(#reasonGradient)" radius={[0, 6, 6, 0]} isAnimationActive={false} />
         <defs>
           <linearGradient id="reasonGradient" x1="0" y1="0" x2="1" y2="0">
             <stop offset="0%" stopColor="#f15d7c" />

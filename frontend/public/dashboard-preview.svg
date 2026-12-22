@@ -1,0 +1,242 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" fill="none">
+  <defs>
+    <linearGradient id="background" x1="238" y1="0" x2="1600" y2="1000" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0D101B"/>
+      <stop offset="1" stop-color="#090B14"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="272" y1="136" x2="1566" y2="948" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#141827"/>
+      <stop offset="1" stop-color="#101421"/>
+    </linearGradient>
+    <linearGradient id="purple" x1="20" y1="20" x2="56" y2="56" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#9C94FF"/>
+      <stop offset="1" stop-color="#665CF1"/>
+    </linearGradient>
+    <linearGradient id="areaNegative" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#FF7187" stop-opacity=".24"/>
+      <stop offset="1" stop-color="#FF7187" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="areaNeutral" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#F7BA54" stop-opacity=".17"/>
+      <stop offset="1" stop-color="#F7BA54" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="areaPositive" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#38D9A9" stop-opacity=".17"/>
+      <stop offset="1" stop-color="#38D9A9" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="softGlow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="30"/>
+    </filter>
+    <style>
+      text { font-family: Inter, "Segoe UI", Arial, sans-serif; }
+      .muted { fill: #8A91A5; }
+      .faint { fill: #70778D; }
+      .primary { fill: #F4F5FB; }
+      .line { stroke: #24293A; }
+      .smallcaps { font-size: 9px; font-weight: 700; letter-spacing: 1.15px; }
+      .panel { fill: url(#panel); stroke: #252A3C; }
+    </style>
+  </defs>
+  <rect width="1600" height="1000" rx="22" fill="url(#background)"/>
+
+  <rect width="238" height="1000" fill="#0D101B"/>
+  <path d="M238 0V1000" stroke="#24293A"/>
+  <rect x="20" y="20" width="36" height="36" rx="10" fill="url(#purple)"/>
+  <path d="M38 28V48M28 38H48" stroke="white" stroke-width="2.2" stroke-linecap="round"/>
+  <text x="66" y="38" fill="#F4F5FB" font-size="16" font-weight="700">TweetSense</text>
+  <text x="66" y="52" class="faint" font-size="8" font-weight="700" letter-spacing="1.25">AI INTELLIGENCE</text>
+  <path d="M0 75H238" class="line"/>
+
+  <rect x="12" y="91" width="214" height="61" rx="11" fill="#111522" stroke="#252A3C"/>
+  <rect x="22" y="104" width="34" height="34" rx="8" fill="#1C1A37" stroke="#393365"/>
+  <text x="34" y="126" fill="#B5AEFF" font-size="12" font-weight="700">A</text>
+  <text x="66" y="117" class="primary" font-size="11" font-weight="700">Airline Research</text>
+  <text x="66" y="133" class="faint" font-size="9">Personal workspace</text>
+  <path d="m205 116 5 5 5-5" stroke="#777F93" stroke-width="1.3"/>
+
+  <text x="20" y="180" class="faint smallcaps">WORKSPACE</text>
+  <rect x="10" y="196" width="218" height="42" rx="9" fill="#201E38" stroke="#343052"/>
+  <rect x="10" y="196" width="3" height="42" rx="1.5" fill="#8379FF"/>
+  <rect x="25" y="209" width="15" height="15" rx="3" stroke="#AAA3FF" stroke-width="1.4"/>
+  <path d="M30 209v15m-5-10h15" stroke="#AAA3FF" stroke-width="1.1"/>
+  <text x="51" y="222" fill="#F4F5FB" font-size="11" font-weight="700">Dashboard</text>
+  <g fill="#9BA2B5" font-size="11" font-weight="600">
+    <path d="M26 267c0-5 4-9 9-9m-9 9c5 0 9 4 9 9m-9-9h17m-8-10 5 10-5 9" stroke="#9BA2B5" stroke-width="1.4" stroke-linecap="round"/>
+    <text x="51" y="271">Sentiment Analyzer</text>
+    <path d="M27 303v16m0-16 5 6-5 3m0 7 6-4 5 4m0-12v12" stroke="#9BA2B5" stroke-width="1.3" stroke-linecap="round"/>
+    <text x="51" y="316">Analytics</text>
+    <path d="m27 349 3-10 6 10-5-2-4 2Zm4-10v-4" stroke="#9BA2B5" stroke-width="1.3" stroke-linejoin="round"/>
+    <text x="51" y="362">Airline Insights</text>
+    <path d="M27 391c0-5 4-8 8-8m-8 8c0 5 4 8 8 8m-8-8h16" stroke="#9BA2B5" stroke-width="1.4" stroke-linecap="round"/>
+    <text x="51" y="395">Tweet History</text>
+  </g>
+  <rect x="180" y="382" width="38" height="17" rx="5" fill="#151927" stroke="#2B3041"/>
+  <text x="187" y="394" fill="#858DA2" font-size="7" font-weight="700">LOCAL</text>
+  <text x="20" y="443" class="faint smallcaps">PREFERENCES</text>
+  <path d="M28 469h14m-11-4v8m5-4h8m-4-4v8" stroke="#9BA2B5" stroke-width="1.4" stroke-linecap="round"/>
+  <text x="51" y="473" fill="#9BA2B5" font-size="11" font-weight="600">Settings</text>
+
+  <path d="M0 910H238" class="line"/>
+  <circle cx="19" cy="938" r="4" fill="#45DCA2"/>
+  <circle cx="19" cy="938" r="8" fill="#45DCA2" opacity=".14"/>
+  <text x="32" y="942" class="primary" font-size="10" font-weight="700">Model online</text>
+  <text x="32" y="956" class="faint" font-size="8">LinearSVC · TF-IDF</text>
+  <rect x="196" y="931" width="24" height="18" rx="5" fill="#151927" stroke="#2B3041"/>
+  <text x="204" y="944" class="faint" font-size="8">v1</text>
+  <path d="M0 972H238" class="line"/>
+  <circle cx="29" cy="987" r="12" fill="#555C7E"/>
+  <text x="22" y="990" fill="white" font-size="8" font-weight="700">TS</text>
+  <text x="50" y="985" class="primary" font-size="9" font-weight="700">Research team</text>
+  <text x="50" y="996" class="faint" font-size="7">Free workspace</text>
+
+  <text x="272" y="31" class="faint" font-size="9" font-weight="600">Good afternoon,</text>
+  <text x="339" y="31" fill="#AAA3FF" font-size="9" font-weight="700">analyst</text>
+  <text x="272" y="62" class="primary" font-size="24" font-weight="700" letter-spacing="-.6">Your airline sentiment, at a glance.</text>
+  <text x="272" y="83" class="muted" font-size="10">A live read on 14,640 passenger voices.</text>
+  <rect x="1155" y="22" width="164" height="38" rx="9" fill="#0F1320" stroke="#252A3C"/>
+  <path d="M1172 34h12m-10-3v13m8-13v13m-10-9h12" stroke="#8A91A5" stroke-width="1"/>
+  <text x="1192" y="46" class="muted" font-size="9">Tuesday, December 22</text>
+  <rect x="1328" y="22" width="165" height="38" rx="9" fill="#0F1320" stroke="#252A3C"/>
+  <circle cx="1347" cy="41" r="6" stroke="#8A91A5" stroke-width="1.3"/>
+  <path d="m1352 46 4 4" stroke="#8A91A5" stroke-width="1.3" stroke-linecap="round"/>
+  <text x="1363" y="45" class="faint" font-size="9">Search anything...</text>
+  <text x="1470" y="45" class="faint" font-size="8">⌘ K</text>
+  <rect x="1502" y="22" width="38" height="38" rx="9" fill="#111522" stroke="#252A3C"/>
+  <circle cx="1521" cy="41" r="6" stroke="#AAA3FF" stroke-width="1.4"/>
+  <path d="M1521 31v3m0 14v3m-10-10h3m14 0h3m-17-7 2 2m10 10 2 2m0-14-2 2m-10 10-2 2" stroke="#AAA3FF" stroke-width="1.2" stroke-linecap="round"/>
+  <circle cx="1568" cy="41" r="19" fill="#706B9F"/>
+  <text x="1559" y="44" fill="white" font-size="9" font-weight="700">TS</text>
+  <path d="M238 112H1600" class="line"/>
+
+  <g>
+    <rect x="272" y="136" width="314" height="136" rx="13" class="panel"/>
+    <rect x="599" y="136" width="314" height="136" rx="13" class="panel"/>
+    <rect x="926" y="136" width="314" height="136" rx="13" class="panel"/>
+    <rect x="1253" y="136" width="313" height="136" rx="13" class="panel"/>
+
+    <rect x="288" y="152" width="32" height="32" rx="9" fill="#211F40"/>
+    <path d="M297 161h14v11h-8l-4 3v-3h-2v-11Zm3 4h8m-8 3h6" stroke="#AAA3FF" stroke-width="1.4" stroke-linejoin="round"/>
+    <text x="500" y="168" class="faint smallcaps" font-size="7">↗ DATASET</text>
+    <text x="289" y="209" class="muted" font-size="10">Total tweets</text>
+    <text x="289" y="244" class="primary" font-size="28" font-weight="700">14,640</text>
+    <text x="548" y="224" class="muted" font-size="9" text-anchor="end">100.0%</text>
+    <text x="548" y="239" class="faint" font-size="8" text-anchor="end">of total</text>
+
+    <rect x="615" y="152" width="32" height="32" rx="9" fill="#2A1B2A"/>
+    <path d="m625 162-4 7 7-1 4 5 4-5 7 1-4-7m-7-2v8m-3-3h6" stroke="#FF7187" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round"/>
+    <text x="827" y="168" class="faint smallcaps" font-size="7">↗ DATASET</text>
+    <text x="616" y="209" class="muted" font-size="10">Negative</text>
+    <text x="616" y="244" class="primary" font-size="28" font-weight="700">9,178</text>
+    <text x="875" y="224" class="muted" font-size="9" text-anchor="end">62.7%</text>
+    <text x="875" y="239" class="faint" font-size="8" text-anchor="end">of total</text>
+
+    <rect x="942" y="152" width="32" height="32" rx="9" fill="#29251D"/>
+    <circle cx="958" cy="168" r="7" stroke="#F7BA54" stroke-width="1.5"/>
+    <circle cx="958" cy="168" r="2" fill="#F7BA54"/>
+    <text x="1154" y="168" class="faint smallcaps" font-size="7">↗ DATASET</text>
+    <text x="943" y="209" class="muted" font-size="10">Neutral</text>
+    <text x="943" y="244" class="primary" font-size="28" font-weight="700">3,099</text>
+    <text x="1202" y="224" class="muted" font-size="9" text-anchor="end">21.2%</text>
+    <text x="1202" y="239" class="faint" font-size="8" text-anchor="end">of total</text>
+
+    <rect x="1269" y="152" width="32" height="32" rx="9" fill="#162B2A"/>
+    <path d="M1285 174s-8-5-8-10a4 4 0 0 1 8-2 4 4 0 0 1 8 2c0 5-8 10-8 10Z" stroke="#38D9A9" stroke-width="1.4" stroke-linejoin="round"/>
+    <text x="1481" y="168" class="faint smallcaps" font-size="7">↗ DATASET</text>
+    <text x="1270" y="209" class="muted" font-size="10">Positive</text>
+    <text x="1270" y="244" class="primary" font-size="28" font-weight="700">2,363</text>
+    <text x="1529" y="224" class="muted" font-size="9" text-anchor="end">16.1%</text>
+    <text x="1529" y="239" class="faint" font-size="8" text-anchor="end">of total</text>
+  </g>
+
+  <rect x="272" y="288" width="526" height="307" rx="13" class="panel"/>
+  <text x="290" y="311" class="faint smallcaps">AUDIENCE MOOD</text>
+  <text x="290" y="335" class="primary" font-size="14" font-weight="700">Sentiment distribution</text>
+  <text x="755" y="311" class="faint smallcaps" text-anchor="end">FULL DATASET</text>
+  <circle cx="456" cy="457" r="76" stroke="#262B3D" stroke-width="24"/>
+  <circle cx="456" cy="457" r="76" stroke="#FF7187" stroke-width="24" stroke-dasharray="291 477" transform="rotate(-90 456 457)"/>
+  <circle cx="456" cy="457" r="76" stroke="#F7BA54" stroke-width="24" stroke-dasharray="93 477" stroke-dashoffset="-299" transform="rotate(-90 456 457)"/>
+  <circle cx="456" cy="457" r="76" stroke="#38D9A9" stroke-width="24" stroke-dasharray="70 477" stroke-dashoffset="-401" transform="rotate(-90 456 457)"/>
+  <circle cx="456" cy="457" r="56" fill="#141827"/>
+  <text x="456" y="456" class="primary" font-size="23" font-weight="700" text-anchor="middle">14,640</text>
+  <text x="456" y="475" class="faint smallcaps" font-size="7" text-anchor="middle">TOTAL TWEETS</text>
+  <circle cx="597" cy="426" r="4" fill="#FF7187"/>
+  <text x="610" y="430" class="muted" font-size="10">Negative</text>
+  <text x="728" y="430" class="primary" font-size="10" font-weight="700" text-anchor="end">9,178</text>
+  <text x="773" y="430" class="faint" font-size="9" text-anchor="end">62.7%</text>
+  <circle cx="597" cy="457" r="4" fill="#F7BA54"/>
+  <text x="610" y="461" class="muted" font-size="10">Neutral</text>
+  <text x="728" y="461" class="primary" font-size="10" font-weight="700" text-anchor="end">3,099</text>
+  <text x="773" y="461" class="faint" font-size="9" text-anchor="end">21.2%</text>
+  <circle cx="597" cy="488" r="4" fill="#38D9A9"/>
+  <text x="610" y="492" class="muted" font-size="10">Positive</text>
+  <text x="728" y="492" class="primary" font-size="10" font-weight="700" text-anchor="end">2,363</text>
+  <text x="773" y="492" class="faint" font-size="9" text-anchor="end">16.1%</text>
+
+  <rect x="811" y="288" width="755" height="307" rx="13" class="panel"/>
+  <text x="829" y="311" class="faint smallcaps">VOLUME OVER TIME</text>
+  <text x="829" y="335" class="primary" font-size="14" font-weight="700">Tweet activity</text>
+  <circle cx="1480" cy="311" r="3" fill="#45DCA2"/>
+  <text x="1490" y="314" class="faint smallcaps" font-size="7">2015 DATASET</text>
+  <g stroke="#262B3D" stroke-dasharray="3 5">
+    <path d="M865 368H1535"/><path d="M865 415H1535"/><path d="M865 462H1535"/><path d="M865 509H1535"/><path d="M865 556H1535"/>
+  </g>
+  <g class="faint" font-size="8" text-anchor="end">
+    <text x="851" y="371">2.4k</text><text x="851" y="418">1.8k</text><text x="851" y="465">1.2k</text><text x="851" y="512">600</text><text x="851" y="559">0</text>
+  </g>
+  <path d="M872 520 C930 497 974 486 1022 491 C1080 497 1117 486 1171 479 C1224 474 1256 492 1306 475 C1360 456 1390 389 1438 377 C1470 368 1500 389 1534 414 L1534 556 L872 556Z" fill="url(#areaNegative)"/>
+  <path d="M872 520 C930 497 974 486 1022 491 C1080 497 1117 486 1171 479 C1224 474 1256 492 1306 475 C1360 456 1390 389 1438 377 C1470 368 1500 389 1534 414" stroke="#FF7187" stroke-width="2.2"/>
+  <path d="M872 543 C930 537 979 526 1022 525 C1080 526 1120 526 1171 522 C1225 518 1274 532 1310 516 C1368 494 1410 496 1454 482 C1483 472 1510 484 1534 490 L1534 556 L872 556Z" fill="url(#areaNeutral)"/>
+  <path d="M872 543 C930 537 979 526 1022 525 C1080 526 1120 526 1171 522 C1225 518 1274 532 1310 516 C1368 494 1410 496 1454 482 C1483 472 1510 484 1534 490" stroke="#F7BA54" stroke-width="2"/>
+  <path d="M872 548 C930 544 980 539 1022 539 C1082 539 1120 535 1171 533 C1224 531 1273 542 1310 531 C1369 515 1415 517 1454 510 C1485 504 1510 514 1534 518 L1534 556 L872 556Z" fill="url(#areaPositive)"/>
+  <path d="M872 548 C930 544 980 539 1022 539 C1082 539 1120 535 1171 533 C1224 531 1273 542 1310 531 C1369 515 1415 517 1454 510 C1485 504 1510 514 1534 518" stroke="#38D9A9" stroke-width="2"/>
+  <g class="faint" font-size="8" text-anchor="middle">
+    <text x="894" y="580">02-17</text><text x="985" y="580">02-18</text><text x="1076" y="580">02-19</text><text x="1167" y="580">02-20</text><text x="1258" y="580">02-21</text><text x="1349" y="580">02-22</text><text x="1440" y="580">02-23</text><text x="1530" y="580">02-24</text>
+  </g>
+
+  <rect x="272" y="611" width="864" height="317" rx="13" class="panel"/>
+  <text x="290" y="635" class="faint smallcaps">AIRLINE COMPARISON</text>
+  <text x="290" y="659" class="primary" font-size="14" font-weight="700">What passengers are saying</text>
+  <text x="1067" y="635" fill="#AAA3FF" font-size="9" font-weight="700">Explore airlines →</text>
+  <g font-size="8" font-weight="600">
+    <circle cx="916" cy="677" r="3.5" fill="#FF7187"/><text x="924" y="680" fill="#FF7187">Negative</text>
+    <circle cx="986" cy="677" r="3.5" fill="#F7BA54"/><text x="994" y="680" fill="#F7BA54">Neutral</text>
+    <circle cx="1052" cy="677" r="3.5" fill="#38D9A9"/><text x="1060" y="680" fill="#38D9A9">Positive</text>
+  </g>
+  <g stroke="#262B3D" stroke-dasharray="3 5">
+    <path d="M345 711H1098"/><path d="M345 753H1098"/><path d="M345 795H1098"/><path d="M345 837H1098"/><path d="M345 879H1098"/>
+  </g>
+  <g class="faint" font-size="8" text-anchor="end">
+    <text x="332" y="714">2.8k</text><text x="332" y="756">2.1k</text><text x="332" y="798">1.4k</text><text x="332" y="840">0.7k</text><text x="332" y="882">0.0k</text>
+  </g>
+  <g>
+    <rect x="376" y="721" width="15" height="158" rx="3" fill="#FF7187"/><rect x="395" y="837" width="15" height="42" rx="3" fill="#F7BA54"/><rect x="414" y="849" width="15" height="30" rx="3" fill="#38D9A9"/>
+    <rect x="491" y="743" width="15" height="136" rx="3" fill="#FF7187"/><rect x="510" y="856" width="15" height="23" rx="3" fill="#F7BA54"/><rect x="529" y="863" width="15" height="16" rx="3" fill="#38D9A9"/>
+    <rect x="606" y="761" width="15" height="118" rx="3" fill="#FF7187"/><rect x="625" y="851" width="15" height="28" rx="3" fill="#F7BA54"/><rect x="644" y="859" width="15" height="20" rx="3" fill="#38D9A9"/>
+    <rect x="721" y="808" width="15" height="71" rx="3" fill="#FF7187"/><rect x="740" y="839" width="15" height="40" rx="3" fill="#F7BA54"/><rect x="759" y="845" width="15" height="34" rx="3" fill="#38D9A9"/>
+    <rect x="836" y="822" width="15" height="57" rx="3" fill="#FF7187"/><rect x="855" y="836" width="15" height="43" rx="3" fill="#F7BA54"/><rect x="874" y="846" width="15" height="33" rx="3" fill="#38D9A9"/>
+    <rect x="951" y="868" width="15" height="11" rx="3" fill="#FF7187"/><rect x="970" y="869" width="15" height="10" rx="3" fill="#F7BA54"/><rect x="989" y="870" width="15" height="9" rx="3" fill="#38D9A9"/>
+  </g>
+  <g class="faint" font-size="8" text-anchor="middle">
+    <text x="402" y="900">United</text><text x="517" y="900">US Air</text><text x="632" y="900">American</text><text x="747" y="900">Southwest</text><text x="862" y="900">Delta</text><text x="977" y="900">Virgin</text>
+  </g>
+
+  <rect x="1149" y="611" width="417" height="317" rx="13" class="panel"/>
+  <text x="1167" y="635" class="faint smallcaps">RECENT ACTIVITY</text>
+  <text x="1167" y="659" class="primary" font-size="14" font-weight="700">Your latest analyses</text>
+  <rect x="1518" y="625" width="30" height="30" rx="8" fill="#111522" stroke="#252A3C"/>
+  <path d="m1530 645 8-8m-7 0h7v7" stroke="#9BA2B5" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="1357" cy="767" r="22" fill="#201E38" stroke="#393365"/>
+  <path d="m1357 754 2.4 8.6 8.6 2.4-8.6 2.4-2.4 8.6-2.4-8.6-8.6-2.4 8.6-2.4 2.4-8.6Z" stroke="#AAA3FF" stroke-width="1.3" stroke-linejoin="round"/>
+  <text x="1357" y="811" class="primary" font-size="11" font-weight="700" text-anchor="middle">No analyses yet</text>
+  <text x="1357" y="831" class="faint" font-size="9" text-anchor="middle">Run your first tweet through the sentiment analyzer.</text>
+  <text x="1357" y="858" fill="#AAA3FF" font-size="9" font-weight="700" text-anchor="middle">Analyze a tweet →</text>
+
+  <rect x="272" y="945" width="1294" height="46" rx="12" fill="#15172A" stroke="#302B54"/>
+  <rect x="286" y="953" width="30" height="30" rx="8" fill="#211F40"/>
+  <path d="m301 958 2 7 7 2-7 2-2 7-2-7-7-2 7-2 2-7Z" stroke="#AAA3FF" stroke-width="1.2" stroke-linejoin="round"/>
+  <text x="329" y="966" class="primary" font-size="10" font-weight="700">Start with a passenger voice</text>
+  <text x="329" y="981" class="faint" font-size="8">Try the trained classifier with a tweet, then explore the patterns across the full dataset.</text>
+  <rect x="1437" y="952" width="115" height="32" rx="8" fill="#24213F" stroke="#4A447A"/>
+  <text x="1450" y="972" fill="#D4D0FF" font-size="9" font-weight="700">Open analyzer</text>
+  <path d="M1524 968h12m-5-5 5 5-5 5" stroke="#D4D0FF" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

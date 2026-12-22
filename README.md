@@ -2,6 +2,8 @@
 
 A responsive sentiment analytics dashboard built around the existing airline-tweet `TfidfVectorizer` + `LinearSVC` pickle and the original `Tweets.csv` dataset. The application does not train a model at startup and does not invent probability estimates: LinearSVC predictions are returned as sentiment labels only.
 
+![TweetSense AI dashboard preview](frontend/public/dashboard-preview.svg)
+
 ## Project layout
 
 ```text

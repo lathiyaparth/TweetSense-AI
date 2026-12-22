@@ -33,7 +33,7 @@ export default function SentimentBarChart({ stats, values, horizontal = false })
           contentStyle={{ background: "var(--tooltip-bg)", border: "1px solid var(--border)", borderRadius: 12, color: "var(--text-primary)" }}
           formatter={(value) => [Number(value).toLocaleString(), "Tweets"]}
         />
-        <Bar dataKey="count" radius={horizontal ? [0, 7, 7, 0] : [7, 7, 0, 0]} maxBarSize={horizontal ? 26 : 48}>
+        <Bar dataKey="count" radius={horizontal ? [0, 7, 7, 0] : [7, 7, 0, 0]} maxBarSize={horizontal ? 26 : 48} isAnimationActive={false}>
           {data.map((item) => <Cell key={item.key} fill={SENTIMENT_COLORS[item.key]} />)}
         </Bar>
       </BarChart>

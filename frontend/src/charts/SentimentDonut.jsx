@@ -17,7 +17,7 @@ export default function SentimentDonut({ stats, values, total, compact = false }
       <div className="donut-wrap">
         <ResponsiveContainer width="100%" height="100%">
           <PieChart>
-            <Pie data={chartData} dataKey="value" nameKey="name" innerRadius="72%" outerRadius="92%" paddingAngle={4} stroke="none" startAngle={90} endAngle={-270}>
+            <Pie data={chartData} dataKey="value" nameKey="name" innerRadius="72%" outerRadius="92%" paddingAngle={4} stroke="none" startAngle={90} endAngle={-270} isAnimationActive={false}>
               {chartData.map((item) => <Cell key={item.name} fill={SENTIMENT_COLORS[item.name]} />)}
             </Pie>
             <Tooltip
